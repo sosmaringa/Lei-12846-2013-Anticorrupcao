@@ -2,6 +2,8 @@
 
 Lei nº 12.846, de 1º de agosto de 2013 (Lei Anticorrupção) — texto compilado, em áudio, em português, lida do início ao fim.
 
+Áudio produzido em 12 de dezembro de 2026.
+
 **Ouça online:** https://sosmaringa.github.io/Lei-12846-2013-Anticorrupcao/
 
 ## O áudio
